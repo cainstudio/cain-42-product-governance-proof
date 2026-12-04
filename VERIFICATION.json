@@ -1,0 +1,13 @@
+{
+ "command": "python3 -m cain_products selftest governance-proof",
+ "result": "4 checks pass",
+ "checks": [
+  "pinned_policy_passes",
+  "swapped_policy_fails",
+  "wrong_state_root_fails",
+  "different_policy_different_hash"
+ ],
+ "example_command": "python3 -m cain_products run governance-proof --input example/input.json",
+ "example_result": "see output.json",
+ "evidence_class": "MEASURED_LOCAL_SOURCE_WITHHELD"
+}
